@@ -1,0 +1,43 @@
+# Unified XAI Platform - Requirements
+# Compatible with both audio and image classification
+
+# === Web Framework ===
+streamlit==1.10.0
+
+# === Deep Learning Frameworks ===
+# TensorFlow for audio models
+tensorflow==2.6.2
+keras==2.6.0
+Keras-Preprocessing==1.1.2
+
+# PyTorch for image models
+torch>=1.9.0
+torchvision>=0.10.0
+
+# === Image/Audio Processing ===
+opencv-python==4.5.5.64
+Pillow>=8.0.0
+scikit-image==0.17.2
+librosa==0.9.2
+
+# === XAI Libraries ===
+lime==0.2.0.1
+shap>=0.40.0
+
+# === Scientific Computing ===
+numpy==1.19.5
+scipy>=1.5.0
+pandas==1.1.5
+
+# === Visualization ===
+matplotlib==3.3.4
+
+# === Configuration ===
+pyyaml>=5.4.0
+
+# === Utilities ===
+tqdm>=4.60.0
+
+# === Optional (for advanced features) ===
+# jupyter>=1.0.0
+# ipykernel>=6.0.0

@@ -1,0 +1,66 @@
+# Unified XAI Platform Configuration
+
+# Model paths and configurations
+models:
+  audio:
+    mobilenet:
+      path: "models/audio/mobilenet_audio"
+      type: "tensorflow"
+      accuracy: 0.915
+      input_format: "spectrogram"
+      input_size: [224, 224, 3]
+      classes: ["real", "fake"]
+    
+  image:
+    alexnet:
+      path: "models/image/alexnet_lung.pth"
+      type: "pytorch"
+      accuracy: 0.842
+      input_size: [224, 224, 3]
+      classes: ["benign", "malignant"]
+    
+    densenet:
+      path: "models/image/densenet_lung.pth"
+      type: "pytorch"
+      accuracy: 0.878
+      input_size: [224, 224, 3]
+      classes: ["benign", "malignant"]
+
+# XAI methods configuration
+xai:
+  lime:
+    num_samples: 1000
+    num_features: 10
+    hide_rest: true
+  
+  shap:
+    background_samples: 50
+    max_evals: 500
+  
+  gradcam:
+    layer_name: "auto"  # Auto-detect last conv layer
+    alpha: 0.4  # Overlay transparency
+
+# File paths
+paths:
+  audio_upload: "assets/uploaded_audio"
+  image_upload: "assets/uploaded_images"
+  temp_spectrograms: "assets/temp_spectrograms"
+
+# Input formats
+formats:
+  audio: [".wav", ".mp3"]
+  image: [".png", ".jpg", ".jpeg", ".dcm"]
+
+# Performance settings
+performance:
+  cache_models: true
+  max_upload_size: 200  # MB
+  parallel_xai: false  # Run XAI methods in parallel (experimental)
+
+# UI settings
+ui:
+  theme: "light"
+  sidebar_state: "expanded"
+  show_processing_time: true
+  enable_export: true
