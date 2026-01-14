@@ -31,12 +31,6 @@ st.markdown("""
         color: #666;
         margin-bottom: 2rem;
     }
-    .feature-card {
-        background-color: #f0f2f6;
-        border-radius: 10px;
-        padding: 20px;
-        margin: 10px 0;
-    }
     .metric-card {
         background-color: #e8f4f8;
         border-left: 5px solid #1f77b4;
@@ -95,7 +89,6 @@ def main():
     col1, col2, col3, col4 = st.columns(4)
     
     with col1:
-        st.markdown('<div class="feature-card">', unsafe_allow_html=True)
         st.markdown("### Audio Analysis")
         st.markdown("Upload audio files and detect deepfakes using MobileNet")
         if st.button("Analyze Audio →", key="audio_btn"):
@@ -103,7 +96,6 @@ def main():
         st.markdown('</div>', unsafe_allow_html=True)
     
     with col2:
-        st.markdown('<div class="feature-card">', unsafe_allow_html=True)
         st.markdown("### Image Analysis")
         st.markdown("Upload chest X-rays and detect lung cancer using AlexNet/DenseNet")
         if st.button("Analyze Image →", key="image_btn"):
@@ -111,7 +103,6 @@ def main():
         st.markdown('</div>', unsafe_allow_html=True)
     
     with col3:
-        st.markdown('<div class="feature-card">', unsafe_allow_html=True)
         st.markdown("### Comparison")
         st.markdown("Compare multiple XAI methods side-by-side")
         if st.button("Compare Methods →", key="compare_btn"):
@@ -119,7 +110,6 @@ def main():
         st.markdown('</div>', unsafe_allow_html=True)
     
     with col4:
-        st.markdown('<div class="feature-card">', unsafe_allow_html=True)
         st.markdown("### About")
         st.markdown("Learn about the project and XAI methods")
         if st.button("Learn More →", key="about_btn"):

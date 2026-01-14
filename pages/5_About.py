@@ -62,7 +62,6 @@ col1, col2 = st.columns(2)
 with col1:
     st.markdown("### 🎵 Audio Module")
     st.write("**Model:** MobileNet")
-    st.write("**Accuracy:** 91.5%")
     st.write("**Input:** WAV audio files")
     st.write("**Processing:** MEL spectrogram generation")
     st.write("**Classes:** Real vs Fake (deepfake)")

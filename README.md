@@ -2,12 +2,6 @@
 
 A comprehensive multi-modal explainable AI platform that combines **Deepfake Audio Detection** and **Lung Cancer Detection** with interpretable machine learning techniques.
 
-![Platform](https://img.shields.io/badge/Platform-Streamlit-red)
-![Python](https://img.shields.io/badge/Python-3.8+-blue)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.6-orange)
-![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 ---
 
 ## 📋 Table of Contents
@@ -21,8 +15,9 @@ A comprehensive multi-modal explainable AI platform that combines **Deepfake Aud
 - [Project Structure](#project-structure)
 - [XAI Methods](#xai-methods)
 - [Known Limitations](#known-limitations)
+- [AI Usage Statement](#ai-disclamer)
 - [Credits](#credits)
-- [License](#license)
+
 
 ---
 
@@ -40,9 +35,9 @@ The platform provides three explainability techniques (LIME, Grad-CAM, SHAP) to 
 ## ✨ Features
 
 ### Multi-Modal Support
-- 🎵 **Audio Analysis**: Upload WAV files for deepfake detection
-- 🩻 **Image Analysis**: Upload chest X-rays for cancer detection
-- 📊 **Side-by-Side Comparison**: Compare multiple XAI methods simultaneously
+- **Audio Analysis**: Upload WAV files for deepfake detection
+- **Image Analysis**: Upload chest X-rays for cancer detection
+- **Side-by-Side Comparison**: Compare multiple XAI methods simultaneously
 
 ### Explainable AI Techniques
 - **LIME** (Local Interpretable Model-agnostic Explanations)
@@ -109,7 +104,7 @@ The platform provides three explainability techniques (LIME, Grad-CAM, SHAP) to 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/tcboris/Project_XAI_Unified_Interface
 cd Unified-XAI-Platform
 ```
 
@@ -147,7 +142,7 @@ pip install -r requirements.txt
 ### Launch the Application
 
 ```bash
-streamlit run app.py
+streamlit run Accueil.py
 ```
 
 The application will open in your default browser at `http://localhost:8501`
@@ -219,7 +214,7 @@ The application will open in your default browser at `http://localhost:8501`
 ```
 Unified-XAI-Platform/
 │
-├── app.py                      # Main Streamlit application
+├── Accueil.py                      # Main Streamlit application
 ├── config.yaml                 # Configuration file
 ├── requirements.txt            # Python dependencies
 ├── README.md                   # This file
@@ -337,10 +332,44 @@ Unified-XAI-Platform/
 
 ---
 
+## 🤖 AI Usage Statement
+
+This project was developed with the assistance of **Generative AI tools**, including but not limited to **GitHub Copilot** and **ChatGPT**. These tools were utilized throughout the development process in the following ways:
+
+### Code Development
+
+- **Code Refactoring and Optimization**: AI tools helped restructure the original standalone repositories into a cohesive modular platform. This included organizing the codebase into distinct `modules` for classification and `xai_modules` for explainability logic to improve maintainability.
+- **Implementation Assistance**: Generated boilerplate code for Streamlit interface components and suggested implementation patterns for unifying the execution of TensorFlow (Audio) and PyTorch (Image) models within a single session.
+
+### Documentation
+
+- **Documentation Writing**: AI tools assisted in creating clear, comprehensive documentation, including this README file, setup instructions for the virtual environment, and the documentation of known limitations regarding SHAP compatibility.
+
+### Debugging and Troubleshooting
+
+- **Error Resolution**: AI tools helped identify and resolve specific integration bugs, such as diagnosing the `TypeError` encountered when applying SHAP to variable-input TensorFlow models and suggesting the implementation of compatibility filtering.
+- **Library Compatibility**: Assistance was provided in resolving dependency conflicts between the different versions of libraries required for audio processing (Librosa) and visualization (Matplotlib).
+
+### Design and Architecture
+
+- **UI/UX Design Suggestions**: AI tools contributed to the user interface design by recommending the step-by-step workflow structure and the layout for the "Comparison" page to effectively display side-by-side visualizations.
+- **Visual Hierarchy**: Suggestions were implemented to minimize visual clutter and present confidence scores and prediction metrics clearly to the user.
+
+### Ethical Considerations
+
+While AI tools significantly accelerated development, all generated code was:
+- **Reviewed and Validated**: Human developers manually verified the correctness of the XAI visualizations (LIME, Grad-CAM) to ensure they accurately reflected model behavior.
+- **Tested Thoroughly**: The integration was tested against the project's testing checklist to ensure the platform functions correctly across both audio and image modalities.
+- **Customized and Adapted**: The code was adapted to handle the specific constraints of the pre-trained MobileNet and AlexNet/DenseNet models used in this project.
+
+The final implementation reflects a collaborative effort between human expertise and AI assistance, ensuring quality, reliability, and interpretability.
+
+---
+
 ## 👥 Contributors
 
 - **TD Group**: DIA 3 - ESILV A5
 - **Team Members**: Chloé DE WILDE, Romain PAUPE, Charles PERIER, Antoine RICHARD & Thomas VALESI
-- **Original Audio Repository**: [Link]
-- **Original Image Repository**: [Link]
+- **Original Audio Repository**: https://github.com/Guri10/Deepfake-Audio-Detection-with-XAI
+- **Original Image Repository**: https://github.com/schaudhuri16/LungCancerDetection
 
