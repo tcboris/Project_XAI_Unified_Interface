@@ -69,15 +69,12 @@ def main():
     with col2:
         st.markdown("### Quick Stats")
         
-        st.markdown('<div class="metric-card">', unsafe_allow_html=True)
         st.metric("Supported Input Types", "2", delta="Audio + Image")
         st.markdown('</div>', unsafe_allow_html=True)
         
-        st.markdown('<div class="metric-card">', unsafe_allow_html=True)
         st.metric("Available Models", "3", delta="MobileNet, AlexNet, DenseNet")
         st.markdown('</div>', unsafe_allow_html=True)
         
-        st.markdown('<div class="metric-card">', unsafe_allow_html=True)
         st.metric("XAI Methods", "3", delta="LIME, SHAP, Grad-CAM")
         st.markdown('</div>', unsafe_allow_html=True)
     
@@ -158,27 +155,9 @@ def main():
     
     st.markdown("---")
     
-    # Footer
-    st.markdown("### Documentation & Support")
-    
-    col1, col2, col3 = st.columns(3)
-    
-    with col1:
-        st.markdown("**User Guide**")
-        st.markdown("Step-by-step instructions for using the platform")
-    
-    with col2:
-        st.markdown("**Technical Details**")
-        st.markdown("Model architectures, XAI algorithms, and performance metrics")
-    
-    with col3:
-        st.markdown("**FAQ**")
-        st.markdown("Common questions and troubleshooting tips")
-    
-    st.markdown("---")
     
     # Credits
-    with st.expander("Project Credits & AI Usage"):
+    with st.expander("Project Credits"):
         st.markdown("""
         ### Team Members - TD Group DIA 3
         - Chloé DE WILDE
@@ -186,16 +165,6 @@ def main():
         - Charles PERIER
         - Antoine RICHARD
         - Thomas VALESI
-        
-        ### Generative AI Usage Statement
-        This project was developed with assistance from:
-        - **Tool Used**: GitHub Copilot / Claude 3.5 Sonnet
-        - **Purpose**: 
-          - Code refactoring and modularization
-          - XAI implementation (SHAP, LIME, Grad-CAM)
-          - Documentation writing
-          - Architecture design for unified platform
-          - Debugging and optimization
         
         ### Original Projects
         - **Deepfake Audio Detection**: [Original GitHub Repository]
